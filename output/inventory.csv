@@ -1,0 +1,4 @@
+asset,record_count,first_seen_utc,last_seen_utc,observed_events,observed_severities,observed_sources,asset_owner,asset_description,ownership_status
+LAB-01,9,2026-01-01T10:00:00Z,2026-01-02T06:00:00Z,health_check; login_failed; policy_denied,high; low; medium,lab-endpoint; lab-gateway; lab-service,Not specified in supplied files,Fictional lab asset; description not supplied,Owner information required
+LAB-02,7,2026-01-01T11:00:00Z,2026-01-02T07:00:00Z,health_check; login_failed; policy_denied,high; low; medium,lab-endpoint; lab-gateway; lab-service,Not specified in supplied files,Fictional lab asset; description not supplied,Owner information required
+LAB-03,8,2026-01-01T08:00:00Z,2026-01-02T05:00:00Z,health_check; login_failed; policy_denied,high; medium,lab-endpoint; lab-gateway; lab-service,Not specified in supplied files,Fictional lab asset; description not supplied,Owner information required

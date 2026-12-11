@@ -1,0 +1,109 @@
+﻿**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261211190423
+Nom d'utilisateur : LAPTOP-VRSDJLJT\ASUS
+Utilisateur runAs :  LAPTOP-VRSDJLJT\ASUS
+Nom de la configuration : 
+Ordinateur : LAPTOP-VRSDJLJT (Microsoft Windows NT 10.0.26300.0)
+Application hôte : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+ID de processus : 26428
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcription démarrée, le fichier de sortie est .\evidence\execution-log.txt
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>python scripts/build_inventory.py
+
+(base)
+]633;D;1]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>python scripts/validate_inventory.py
+
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>Stop-Transcript
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261211190733
+**********************
+**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261211190813
+Nom d'utilisateur : LAPTOP-VRSDJLJT\ASUS
+Utilisateur runAs :  LAPTOP-VRSDJLJT\ASUS
+Nom de la configuration : 
+Ordinateur : LAPTOP-VRSDJLJT (Microsoft Windows NT 10.0.26300.0)
+Application hôte : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+ID de processus : 26428
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcription démarrée, le fichier de sortie est .\evidence\execution-log.txt
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>python scripts/build_inventory.py
+Processed 24 records.
+Created inventory for 3 distinct assets.
+Output: D:\projects\incident_response\Task1_Inventory_Authorized_Lab\output\inventory.csv
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>python scripts/validate_inventory.py
+Observed: Rejected correctly: Duplicate alert_id value(s): ALERT-0001
+
+Evidence saved to: D:\projects\incident_response\Task1_Inventory_Authorized_Lab\evidence\validation-results.csv
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>Stop-Transcript
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261211190852
+**********************
+**********************
+Début de la transcription Windows PowerShell
+Heure de début : 20261211192211
+Nom d'utilisateur : LAPTOP-VRSDJLJT\ASUS
+Utilisateur runAs :  LAPTOP-VRSDJLJT\ASUS
+Nom de la configuration : 
+Ordinateur : LAPTOP-VRSDJLJT (Microsoft Windows NT 10.0.26300.0)
+Application hôte : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+ID de processus : 26428
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+(base)
+]633;D]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>python scripts/build_inventory.py
+
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>python scripts/validate_inventory.py
+
+(base)
+]633;D;0]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+(base)
+]633;D]633;A]633;P;Cwd=D:\x5cprojects\x5cincident_response\x5cTask1_Inventory_Authorized_Lab;614398ee-6d49-4f37-b6c0-bb6a771d44e1PS D:\projects\incident_response\Task1_Inventory_Authorized_Lab> ]633;B
+PS>Stop-Transcript | Out-Null
+**********************
+Fin de la transcription Windows PowerShell
+Heure de fin : 20261211192221
+**********************

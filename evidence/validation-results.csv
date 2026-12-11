@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 records and generate 3 assets.,Accepted 24 records; generated 3 assets.,PASS,Executed validation test
+T02,Missing or empty input,Reject empty input.,Rejected correctly: Input file contains no records.,PASS,Executed validation test
+T03,Constraint violation,Reject duplicate alert IDs.,Rejected correctly: Duplicate alert IDs detected.,PASS,Executed validation test
