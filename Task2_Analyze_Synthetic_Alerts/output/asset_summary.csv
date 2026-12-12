@@ -1,0 +1,4 @@
+asset,alert_count,first_seen_utc,last_seen_utc,event_types,severity_levels,sources
+LAB-01,9,2026-01-01 10:00:00+00:00,2026-01-02 06:00:00+00:00,"health_check, login_failed, policy_denied","high, low, medium","lab-endpoint, lab-gateway, lab-service"
+LAB-02,7,2026-01-01 11:00:00+00:00,2026-01-02 07:00:00+00:00,"health_check, login_failed, policy_denied","high, low, medium","lab-endpoint, lab-gateway, lab-service"
+LAB-03,8,2026-01-01 08:00:00+00:00,2026-01-02 05:00:00+00:00,"health_check, login_failed, policy_denied","high, medium","lab-endpoint, lab-gateway, lab-service"

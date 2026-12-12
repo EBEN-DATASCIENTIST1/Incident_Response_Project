@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 valid alerts and identify 3 assets.,Accepted 24 alerts and generated 3 asset groups.,PASS,Original practice-data.csv and generated analysis outputs.
+T02,Missing or empty input,Reject an empty dataset.,Rejected correctly: Input contains no records.,PASS,Temporary empty-input.csv
+T03,Constraint violation,Reject duplicate alert IDs.,Rejected correctly: Duplicate alert_id value(s): ['ALERT-0001'],PASS,Temporary duplicate-input.csv

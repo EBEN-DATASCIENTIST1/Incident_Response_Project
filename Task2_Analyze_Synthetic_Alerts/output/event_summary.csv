@@ -1,0 +1,4 @@
+event,alert_count
+health_check,10
+login_failed,7
+policy_denied,7

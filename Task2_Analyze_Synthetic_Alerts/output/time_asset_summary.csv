@@ -1,0 +1,25 @@
+time_bucket_utc,asset,alert_count,alert_ids,event_types,severity_levels
+2026-01-01 08:00:00+00:00,LAB-03,1,ALERT-0001,health_check,medium
+2026-01-01 09:00:00+00:00,LAB-03,1,ALERT-0002,policy_denied,medium
+2026-01-01 10:00:00+00:00,LAB-01,1,ALERT-0003,health_check,medium
+2026-01-01 11:00:00+00:00,LAB-02,1,ALERT-0004,login_failed,medium
+2026-01-01 12:00:00+00:00,LAB-02,1,ALERT-0005,policy_denied,low
+2026-01-01 13:00:00+00:00,LAB-03,1,ALERT-0006,health_check,medium
+2026-01-01 14:00:00+00:00,LAB-01,1,ALERT-0007,health_check,low
+2026-01-01 15:00:00+00:00,LAB-03,1,ALERT-0008,login_failed,medium
+2026-01-01 16:00:00+00:00,LAB-01,1,ALERT-0009,health_check,low
+2026-01-01 17:00:00+00:00,LAB-03,1,ALERT-0010,login_failed,medium
+2026-01-01 18:00:00+00:00,LAB-01,1,ALERT-0011,health_check,high
+2026-01-01 19:00:00+00:00,LAB-02,1,ALERT-0012,health_check,low
+2026-01-01 20:00:00+00:00,LAB-02,1,ALERT-0013,policy_denied,low
+2026-01-01 21:00:00+00:00,LAB-01,1,ALERT-0014,login_failed,high
+2026-01-01 22:00:00+00:00,LAB-02,1,ALERT-0015,policy_denied,low
+2026-01-01 23:00:00+00:00,LAB-02,1,ALERT-0016,login_failed,high
+2026-01-02 00:00:00+00:00,LAB-01,1,ALERT-0017,login_failed,medium
+2026-01-02 01:00:00+00:00,LAB-03,1,ALERT-0018,policy_denied,high
+2026-01-02 02:00:00+00:00,LAB-03,1,ALERT-0019,login_failed,medium
+2026-01-02 03:00:00+00:00,LAB-01,1,ALERT-0020,health_check,low
+2026-01-02 04:00:00+00:00,LAB-01,1,ALERT-0021,policy_denied,low
+2026-01-02 05:00:00+00:00,LAB-03,1,ALERT-0022,health_check,medium
+2026-01-02 06:00:00+00:00,LAB-01,1,ALERT-0023,health_check,high
+2026-01-02 07:00:00+00:00,LAB-02,1,ALERT-0024,policy_denied,high

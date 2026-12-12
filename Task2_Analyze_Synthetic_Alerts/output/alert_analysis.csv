@@ -1,0 +1,25 @@
+alert_id,timestamp,asset,event,severity,source,time_bucket_utc
+ALERT-0001,2026-01-01 08:00:00+00:00,LAB-03,health_check,medium,lab-endpoint,2026-01-01 08:00:00+00:00
+ALERT-0002,2026-01-01 09:00:00+00:00,LAB-03,policy_denied,medium,lab-endpoint,2026-01-01 09:00:00+00:00
+ALERT-0003,2026-01-01 10:00:00+00:00,LAB-01,health_check,medium,lab-endpoint,2026-01-01 10:00:00+00:00
+ALERT-0004,2026-01-01 11:00:00+00:00,LAB-02,login_failed,medium,lab-gateway,2026-01-01 11:00:00+00:00
+ALERT-0005,2026-01-01 12:00:00+00:00,LAB-02,policy_denied,low,lab-service,2026-01-01 12:00:00+00:00
+ALERT-0006,2026-01-01 13:00:00+00:00,LAB-03,health_check,medium,lab-gateway,2026-01-01 13:00:00+00:00
+ALERT-0007,2026-01-01 14:00:00+00:00,LAB-01,health_check,low,lab-service,2026-01-01 14:00:00+00:00
+ALERT-0008,2026-01-01 15:00:00+00:00,LAB-03,login_failed,medium,lab-service,2026-01-01 15:00:00+00:00
+ALERT-0009,2026-01-01 16:00:00+00:00,LAB-01,health_check,low,lab-endpoint,2026-01-01 16:00:00+00:00
+ALERT-0010,2026-01-01 17:00:00+00:00,LAB-03,login_failed,medium,lab-service,2026-01-01 17:00:00+00:00
+ALERT-0011,2026-01-01 18:00:00+00:00,LAB-01,health_check,high,lab-service,2026-01-01 18:00:00+00:00
+ALERT-0012,2026-01-01 19:00:00+00:00,LAB-02,health_check,low,lab-service,2026-01-01 19:00:00+00:00
+ALERT-0013,2026-01-01 20:00:00+00:00,LAB-02,policy_denied,low,lab-endpoint,2026-01-01 20:00:00+00:00
+ALERT-0014,2026-01-01 21:00:00+00:00,LAB-01,login_failed,high,lab-gateway,2026-01-01 21:00:00+00:00
+ALERT-0015,2026-01-01 22:00:00+00:00,LAB-02,policy_denied,low,lab-endpoint,2026-01-01 22:00:00+00:00
+ALERT-0016,2026-01-01 23:00:00+00:00,LAB-02,login_failed,high,lab-endpoint,2026-01-01 23:00:00+00:00
+ALERT-0017,2026-01-02 00:00:00+00:00,LAB-01,login_failed,medium,lab-gateway,2026-01-02 00:00:00+00:00
+ALERT-0018,2026-01-02 01:00:00+00:00,LAB-03,policy_denied,high,lab-endpoint,2026-01-02 01:00:00+00:00
+ALERT-0019,2026-01-02 02:00:00+00:00,LAB-03,login_failed,medium,lab-service,2026-01-02 02:00:00+00:00
+ALERT-0020,2026-01-02 03:00:00+00:00,LAB-01,health_check,low,lab-service,2026-01-02 03:00:00+00:00
+ALERT-0021,2026-01-02 04:00:00+00:00,LAB-01,policy_denied,low,lab-endpoint,2026-01-02 04:00:00+00:00
+ALERT-0022,2026-01-02 05:00:00+00:00,LAB-03,health_check,medium,lab-service,2026-01-02 05:00:00+00:00
+ALERT-0023,2026-01-02 06:00:00+00:00,LAB-01,health_check,high,lab-gateway,2026-01-02 06:00:00+00:00
+ALERT-0024,2026-01-02 07:00:00+00:00,LAB-02,policy_denied,high,lab-gateway,2026-01-02 07:00:00+00:00
