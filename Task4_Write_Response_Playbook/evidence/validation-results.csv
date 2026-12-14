@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept 24 alerts and generate a complete response playbook,Accepted 24 alerts; required sections verified; output file exists and is non-empty,PASS,Input validation successful; playbook structure and output verified
+T02,Missing or empty input,Reject empty input,Rejected correctly: Input file contains no records.,PASS,ValueError raised for empty input
+T03,Constraint violation,Reject duplicate alert IDs,Rejected correctly: Duplicate alert_id value(s): ['ALERT-0001'],PASS,Duplicate alert ID detected
